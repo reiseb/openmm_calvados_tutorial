@@ -11,6 +11,7 @@ cd week13
 git clone https://github.com/reiseb/openmm_calvados_tutorial.git
 cd openmm_calvados_tutorial
 bash install-openmm-calvados.sh
+conda activate /scratch/$USER/conda_envs/calvados/
 ```
 4. Run this command to start Jupyter:
 ```
