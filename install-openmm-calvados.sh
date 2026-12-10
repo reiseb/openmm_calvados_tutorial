@@ -16,7 +16,7 @@ source /software/ncbr/softrepo/python/miniconda-uv/python-312/x86_64/para/etc/pr
 echo "preparing environment"
 conda create -p $CALVADOS_ENV python=3.13
 conda activate $CALVADOS_ENV
-conda install -c conda-forge openmm=8.2.0 openmmforcefields jupyterlab matplotlib numpy
+conda install -c conda-forge openmm=8.2.0 openmmforcefields jupyterlab matplotlib numpy openmm-setup
 
 # install calvados
 echo "installing calvados"
